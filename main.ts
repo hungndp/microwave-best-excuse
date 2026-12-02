@@ -5,13 +5,14 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 // The entry line, built in two parts: the setup — the soup rode the plate
 // for SPINS spins in MINUTES minutes and still came out cold — then the
-// punch: the microwave promotes the plate to head chef and retires from
-// heating. 18 spins in 3 minutes is the plate's real turntable rate (~6 rpm).
+// punch: a flat deadpan inventory of what is left — it spins and its light
+// is on — ending on the terminal noun "lightbulb", twist word last.
+// 18 spins in 3 minutes is the plate's real turntable rate (~6 rpm).
 const SPINS = 18;
 const MINUTES = 3;
 const SETUP =
   `Your soup did ${SPINS} spins in ${MINUTES} minutes and came out cold, so `;
-const PUNCH = "I promoted the plate to head chef and retired from heating.";
+const PUNCH = "now I am a turntable with a lightbulb.";
 const LINE = SETUP + PUNCH;
 const CHAR_LIMIT = 280; // chars — this kit's gate caps the file at 280
 

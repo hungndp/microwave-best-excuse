@@ -6,9 +6,9 @@
 
 One line — the excuse the microwave offers when the food comes out cold but the plate has been turning the whole time — for make.fun's "The Microwave's Best Excuse" bounty ($2 in USDC).
 
-The line `main.ts` writes to `/output/entry.txt` (117 characters, no trailing newline):
+The line `main.ts` writes to `/output/entry.txt` (96 characters, no trailing newline):
 
-> Your soup did 18 spins in 3 minutes and came out cold, so I promoted the plate to head chef and retired from heating.
+> Your soup did 18 spins in 3 minutes and came out cold, so now I am a turntable with a lightbulb.
 
 ## Run it
 
